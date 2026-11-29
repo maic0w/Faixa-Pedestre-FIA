@@ -1,0 +1,175 @@
+{
+  "epistemic_note": "O Índice de Conflito Observacional (ICO) é um indicador observacional de suporte à priorização técnica de vistorias viárias (SMTT) e não representa probabilidade absoluta de colisão ou risco absoluto de sinistro.",
+  "sessions": [
+    {
+      "video_id": "sessao_critica_av_beira_mar",
+      "eventos_elegiveis": 5,
+      "t_referencia_s": 30.0,
+      "events": [
+        {
+          "event_id": "BM_001",
+          "pedestrian_track_id": 101,
+          "vehicle_track_id": 201,
+          "roi_id": "faixa_beira_mar",
+          "t_entry_pedestrian": 2.0,
+          "t_exit_pedestrian": 6.0,
+          "t_entry_vehicle": 6.9,
+          "pet_s": 0.9,
+          "is_pet_critical": true,
+          "pedestrian_wait_time_s": 26.0,
+          "vehicle_yielded": false,
+          "is_valid": true
+        },
+        {
+          "event_id": "BM_002",
+          "pedestrian_track_id": 102,
+          "vehicle_track_id": 202,
+          "roi_id": "faixa_beira_mar",
+          "t_entry_pedestrian": 14.0,
+          "t_exit_pedestrian": 18.2,
+          "t_entry_vehicle": 19.6,
+          "pet_s": 1.4,
+          "is_pet_critical": true,
+          "pedestrian_wait_time_s": 22.0,
+          "vehicle_yielded": false,
+          "is_valid": true
+        },
+        {
+          "event_id": "BM_003",
+          "pedestrian_track_id": 103,
+          "vehicle_track_id": 203,
+          "roi_id": "faixa_beira_mar",
+          "t_entry_pedestrian": 28.0,
+          "t_exit_pedestrian": 32.5,
+          "t_entry_vehicle": 34.1,
+          "pet_s": 1.6,
+          "is_pet_critical": true,
+          "pedestrian_wait_time_s": 28.0,
+          "vehicle_yielded": false,
+          "is_valid": true
+        },
+        {
+          "event_id": "BM_004",
+          "pedestrian_track_id": 104,
+          "vehicle_track_id": 204,
+          "roi_id": "faixa_beira_mar",
+          "t_entry_pedestrian": 42.0,
+          "t_exit_pedestrian": 46.0,
+          "t_entry_vehicle": 47.8,
+          "pet_s": 1.8,
+          "is_pet_critical": true,
+          "pedestrian_wait_time_s": 24.0,
+          "vehicle_yielded": false,
+          "is_valid": true
+        },
+        {
+          "event_id": "BM_005",
+          "pedestrian_track_id": 105,
+          "vehicle_track_id": 205,
+          "roi_id": "faixa_beira_mar",
+          "t_entry_pedestrian": 55.0,
+          "t_exit_pedestrian": 59.5,
+          "t_entry_vehicle": 63.0,
+          "pet_s": 3.5,
+          "is_pet_critical": false,
+          "pedestrian_wait_time_s": 20.0,
+          "vehicle_yielded": true,
+          "is_valid": true
+        }
+      ],
+      "expected": {
+        "r_pet": 0.8,
+        "e_norm": 0.8,
+        "d_faixa": 0.8,
+        "ico": 0.8,
+        "ico_score": 80.0,
+        "risk_level": "Crítico"
+      }
+    },
+    {
+      "video_id": "sessao_moderada_av_hermes_fontes",
+      "eventos_elegiveis": 4,
+      "t_referencia_s": 30.0,
+      "events": [
+        {
+          "event_id": "HF_001",
+          "pedestrian_track_id": 301,
+          "vehicle_track_id": 401,
+          "roi_id": "faixa_hermes_fontes",
+          "t_entry_pedestrian": 5.0,
+          "t_exit_pedestrian": 9.0,
+          "t_entry_vehicle": 10.7,
+          "pet_s": 1.7,
+          "is_pet_critical": true,
+          "pedestrian_wait_time_s": 24.0,
+          "vehicle_yielded": false,
+          "is_valid": true
+        },
+        {
+          "event_id": "HF_002",
+          "pedestrian_track_id": 302,
+          "vehicle_track_id": 402,
+          "roi_id": "faixa_hermes_fontes",
+          "t_entry_pedestrian": 18.0,
+          "t_exit_pedestrian": 22.0,
+          "t_entry_vehicle": 25.0,
+          "pet_s": 3.0,
+          "is_pet_critical": false,
+          "pedestrian_wait_time_s": 22.0,
+          "vehicle_yielded": false,
+          "is_valid": true
+        },
+        {
+          "event_id": "HF_003",
+          "pedestrian_track_id": 303,
+          "vehicle_track_id": 403,
+          "roi_id": "faixa_hermes_fontes",
+          "t_entry_pedestrian": 32.0,
+          "t_exit_pedestrian": 36.0,
+          "t_entry_vehicle": 39.5,
+          "pet_s": 3.5,
+          "is_pet_critical": false,
+          "pedestrian_wait_time_s": 20.0,
+          "vehicle_yielded": false,
+          "is_valid": true
+        },
+        {
+          "event_id": "HF_004",
+          "pedestrian_track_id": 304,
+          "vehicle_track_id": 404,
+          "roi_id": "faixa_hermes_fontes",
+          "t_entry_pedestrian": 48.0,
+          "t_exit_pedestrian": 52.0,
+          "t_entry_vehicle": 56.5,
+          "pet_s": 4.5,
+          "is_pet_critical": false,
+          "pedestrian_wait_time_s": 18.0,
+          "vehicle_yielded": true,
+          "is_valid": true
+        }
+      ],
+      "expected": {
+        "r_pet": 0.25,
+        "e_norm": 0.7,
+        "d_faixa": 0.75,
+        "ico": 0.4875,
+        "ico_score": 48.75,
+        "risk_level": "Moderado"
+      }
+    },
+    {
+      "video_id": "sessao_sem_eventos_rua_estancia",
+      "eventos_elegiveis": 0,
+      "t_referencia_s": 30.0,
+      "events": [],
+      "expected": {
+        "r_pet": null,
+        "e_norm": null,
+        "d_faixa": null,
+        "ico": null,
+        "ico_score": null,
+        "risk_level": "N/A"
+      }
+    }
+  ]
+}
