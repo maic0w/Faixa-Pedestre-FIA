@@ -11,6 +11,7 @@ _EXPORTS = {
     "run_evaluation_sweep": ".benchmark_sweep",
     "profile_inference_callables": ".benchmark_latency",
     "run_latency_benchmark": ".benchmark_latency",
+    "prepare_pilot_subset": ".prepare_pilot_subset",
 }
 
 __all__ = list(_EXPORTS.keys())
